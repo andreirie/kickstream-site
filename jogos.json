@@ -1,0 +1,98 @@
+[
+  {
+    "jogoId": "J001", "titulo": "Flamengo x Fluminense",
+    "campeonato": "Campeonato Carioca", "data": "2025-03-15", "horario": "16:00",
+    "time_casa": "Flamengo", "time_visitante": "Fluminense", "placar": "3 x 1",
+    "status": "Disponível", "duracao_min": 110, "avaliacao": 4.8,
+    "descricao": "Clássico carioca válido pela fase de grupos do Cariocão 2025.",
+    "url_thumb": "https://via.placeholder.com/300x170?text=FLA+x+FLU"
+  },
+  {
+    "jogoId": "J002", "titulo": "Palmeiras x Corinthians",
+    "campeonato": "Campeonato Paulista", "data": "2025-03-22", "horario": "18:30",
+    "time_casa": "Palmeiras", "time_visitante": "Corinthians", "placar": "2 x 2",
+    "status": "Disponível", "duracao_min": 113, "avaliacao": 4.9,
+    "descricao": "Derby paulista equilibrado, válido pelo Paulistão 2025.",
+    "url_thumb": "https://via.placeholder.com/300x170?text=PAL+x+COR"
+  },
+  {
+    "jogoId": "J003", "titulo": "Grêmio x Internacional",
+    "campeonato": "Gauchão", "data": "2025-04-05", "horario": "16:00",
+    "time_casa": "Grêmio", "time_visitante": "Internacional", "placar": "1 x 0",
+    "status": "Disponível", "duracao_min": 108, "avaliacao": 4.7,
+    "descricao": "Grenal decidido no segundo tempo, pela rodada do Gauchão.",
+    "url_thumb": "https://via.placeholder.com/300x170?text=GRE+x+INT"
+  },
+  {
+    "jogoId": "J004", "titulo": "Atlético-MG x Cruzeiro",
+    "campeonato": "Campeonato Mineiro", "data": "2025-04-12", "horario": "18:30",
+    "time_casa": "Atlético-MG", "time_visitante": "Cruzeiro", "placar": "0 x 1",
+    "status": "Disponível", "duracao_min": 106, "avaliacao": 4.6,
+    "descricao": "Clássico mineiro com gol solitário do visitante.",
+    "url_thumb": "https://via.placeholder.com/300x170?text=CAM+x+CRU"
+  },
+  {
+    "jogoId": "J005", "titulo": "São Paulo x Santos",
+    "campeonato": "Campeonato Paulista", "data": "2025-04-19", "horario": "16:00",
+    "time_casa": "São Paulo", "time_visitante": "Santos", "placar": "2 x 0",
+    "status": "Disponível", "duracao_min": 104, "avaliacao": 4.5,
+    "descricao": "Vitória tranquila do São Paulo no clássico da Vila.",
+    "url_thumb": "https://via.placeholder.com/300x170?text=SAO+x+SAN"
+  },
+  {
+    "jogoId": "J006", "titulo": "Botafogo x Vasco",
+    "campeonato": "Campeonato Carioca", "data": "2025-04-26", "horario": "18:30",
+    "time_casa": "Botafogo", "time_visitante": "Vasco", "placar": "1 x 1",
+    "status": "Disponível", "duracao_min": 112, "avaliacao": 4.4,
+    "descricao": "Empate movimentado no clássico das multidões.",
+    "url_thumb": "https://via.placeholder.com/300x170?text=BOT+x+VAS"
+  },
+  {
+    "jogoId": "J007", "titulo": "Bahia x Vitória",
+    "campeonato": "Campeonato Baiano", "data": "2025-05-03", "horario": "16:00",
+    "time_casa": "Bahia", "time_visitante": "Vitória", "placar": "3 x 0",
+    "status": "Disponível", "duracao_min": 107, "avaliacao": 4.3,
+    "descricao": "Goleada do Bahia no clássico Ba-Vi.",
+    "url_thumb": "https://via.placeholder.com/300x170?text=BAH+x+VIT"
+  },
+  {
+    "jogoId": "J008", "titulo": "Sport x Náutico",
+    "campeonato": "Campeonato Pernambucano", "data": "2025-05-10", "horario": "16:00",
+    "time_casa": "Sport", "time_visitante": "Náutico", "placar": "2 x 1",
+    "status": "Disponível", "duracao_min": 105, "avaliacao": 4.2,
+    "descricao": "Clássico dos Aflitos decidido nos minutos finais.",
+    "url_thumb": "https://via.placeholder.com/300x170?text=SPO+x+NAU"
+  },
+  {
+    "jogoId": "J009", "titulo": "Fortaleza x Ceará",
+    "campeonato": "Campeonato Cearense", "data": "2025-05-17", "horario": "18:30",
+    "time_casa": "Fortaleza", "time_visitante": "Ceará", "placar": "1 x 2",
+    "status": "Disponível", "duracao_min": 109, "avaliacao": 4.6,
+    "descricao": "Clássico-Rei com virada do Ceará no segundo tempo.",
+    "url_thumb": "https://via.placeholder.com/300x170?text=FOR+x+CEA"
+  },
+  {
+    "jogoId": "J010", "titulo": "Athletico-PR x Coritiba",
+    "campeonato": "Campeonato Paranaense", "data": "2025-05-24", "horario": "16:00",
+    "time_casa": "Athletico-PR", "time_visitante": "Coritiba", "placar": "0 x 0",
+    "status": "Disponível", "duracao_min": 120, "avaliacao": 4.5,
+    "descricao": "Atletiba sem gols, mas com chances claras dos dois lados.",
+    "url_thumb": "https://via.placeholder.com/300x170?text=CAP+x+CFC"
+  },
+  {
+    "jogoId": "J011", "titulo": "Brasil x Argentina",
+    "campeonato": "Eliminatórias Copa 2026", "data": "2025-06-05", "horario": "21:45",
+    "time_casa": "Brasil", "time_visitante": "Argentina", "placar": null,
+    "status": "Em Breve", "duracao_min": null, "avaliacao": null,
+    "descricao": "Clássico sul-americano pelas Eliminatórias da Copa do Mundo 2026.",
+    "url_thumb": "https://via.placeholder.com/300x170?text=BRA+x+ARG"
+  },
+  {
+    "jogoId": "J012", "titulo": "Flamengo x PSG",
+    "campeonato": "Mundial de Clubes FIFA", "data": "2025-06-20", "horario": "15:00",
+    "time_casa": "Flamengo", "time_visitante": "PSG", "placar": null,
+    "status": "Em Breve", "duracao_min": null, "avaliacao": null,
+    "descricao": "Confronto entre Flamengo e PSG pelo Mundial de Clubes FIFA.",
+    "url_thumb": "https://via.placeholder.com/300x170?text=FLA+x+PSG"
+  }
+]
